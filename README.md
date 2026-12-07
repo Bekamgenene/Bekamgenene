@@ -5,7 +5,7 @@
 **CS & Software Engineering student from Ethiopia 🇪🇹**
 Building intelligent applications and practical solutions with AI, Computer Vision and Full-Stack development.
 
-<a href="https://bekam-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://bekamgenene.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 <a href="https://www.linkedin.com/in/bekam-genene-7ba8ba30a"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/></a>
 <a href="mailto:bekamgenene@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/></a>
 
