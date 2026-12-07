@@ -1,188 +1,118 @@
-
 <!-- ================= HEADER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:020024,50:090979,100:00D4FF&text=BEKAM%20GENENE&fontSize=55&fontColor=00E5FF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20COMPUTER%20VISION%20%7C%20FULL%20STACK&descSize=15&descAlignY=60&animation=fadeIn"/>
+<img width="100%" alt="Bekam Genene banner" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020024,50:090979,100:00D4FF&text=BEKAM%20GENENE&fontSize=56&fontColor=00E5FF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20COMPUTER%20VISION%20%7C%20FULL%20STACK&descSize=15&descAlignY=60&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Developer;Computer+Vision+Enthusiast;Python+%7C+React+%7C+Node.js;Building+Real-World+Software+Solutions"/>
+<a href="https://github.com/Bekamgenene">
+<img alt="Typing intro" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Developer;Computer+Vision+Enthusiast;Python+%7C+React+%7C+Node.js;Building+Real-World+Software+Solutions"/>
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=bekamgenene&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/Bekamgenene?style=flat-square&color=00D9FF&labelColor=0d1117&label=FOLLOWERS" alt="Followers"/>
 
 </div>
 
 ---
 
-<!-- ================= INTRO ================= -->
-
-```bash
-$ whoami
-```
-
-# Bekam Genene
+## 👋 About Me
 
 ```text
->> Computer Science & Software Engineering Student
->> AI Engineer | Computer Vision Developer
->> Full-Stack Developer
->> Building intelligent applications and practical solutions
->> Based in Ethiopia 🇪🇹
+$ whoami
+> Bekam Genene
+> Computer Science & Software Engineering Student
+> AI Engineer · Computer Vision Developer · Full-Stack Developer
+> Based in Ethiopia 🇪🇹
 ```
 
-```bash
-$ echo "Welcome to my GitHub"
-```
+I'm passionate about **Artificial Intelligence, Machine Learning, Computer Vision, and Full-Stack Development**. I turn ideas into practical, working software, from trained models to deployed web apps.
 
-I'm passionate about Artificial Intelligence, Machine Learning, Computer Vision, and Full-Stack Development. I enjoy turning ideas into practical software solutions.
+| | |
+|---|---|
+| 🔭 **Focus** | Computer vision, ML modeling, RAG / NLP applications |
+| 🛠️ **Building** | Intelligent apps that solve real-world problems |
+| 🌱 **Learning** | Deeper ML engineering, LLM tooling, scalable full-stack systems |
+| 🤝 **Open to** | Collaboration, internships, and interesting AI projects |
 
 ---
 
-<!-- ================= LINKS ================= -->
-
-## `~/links`
-
-```bash
-$ connect --all-channels
-```
+## 🔗 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/Bekamgenene">
-<img src="https://img.shields.io/badge/GitHub-Profile-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/bekam-genene-7ba8ba30a">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:bekamgenene@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://bekam-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
+<a href="https://github.com/Bekamgenene"><img src="https://img.shields.io/badge/GitHub-Profile-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://www.linkedin.com/in/bekam-genene-7ba8ba30a"><img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+<a href="mailto:bekamgenene@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://bekam-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117"/></a>
 </p>
 
 ---
 
-<!-- ================= STATS ================= -->
-
-## `~/stats`
-
-```bash
-$ gh stats --user bekamgenene
-```
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bekamgenene&show_icons=true&theme=transparent&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bekamgenene&layout=compact&theme=transparent&hide_border=true&title_color=00D9FF&text_color=C9D1D9"/>
-
-</div>
-
-<div align="center">
-
-<img width="80%" src="https://streak-stats.demolab.com?user=bekamgenene&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=888888"/>
-
-</div>
-
----
-
-<!-- ================= CONTRIBUTIONS ================= -->
-
-## `~/contribution-activity`
-
-```bash
-$ render-contributions --last 365d
-```
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bekamgenene&bg_color=020617&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=BEKAM'S%20CONTRIBUTION%20ACTIVITY"/>
-
-</div>
-
----
-
-<!-- ================= PROJECTS ================= -->
-
-## `~/projects`
-
-```bash
-$ ls -l ~/featured-projects
-```
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🤖 Drowsiness Detection System
+Real-time computer vision system that detects driver drowsiness to improve road safety.
 
-Computer Vision project focused on detecting driver drowsiness.
+`Python` `Computer Vision` `AI`
 
-**Focus:** AI · Computer Vision · Python
-
-<a href="https://github.com/Bekamgenene/Drowsiness-Detection-System">↗ View Repository</a>
+[↗ View Repository](https://github.com/Bekamgenene/Drowsiness-Detection-System)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🏦 Credit Risk Probability Model
+Machine learning model that predicts the probability of credit default.
 
-Machine Learning model for predicting credit default probability.
+`Python` `XGBoost` `Scikit-learn`
 
-**Focus:** Python · XGBoost · Scikit-learn
-
-<a href="https://github.com/Bekamgenene/Credit-Risk-Probability-Model">↗ View Repository</a>
+[↗ View Repository](https://github.com/Bekamgenene/Credit-Risk-Probability-Model)
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 Financial RAG Chatbot
+AI-powered assistant for financial customer support and complaint handling using retrieval-augmented generation.
 
-AI-powered chatbot for financial customer support and complaint handling.
+`Python` `RAG` `NLP` `LangChain`
 
-**Focus:** AI · RAG · NLP
-
-<a href="https://github.com/Bekamgenene/rag-complaint-chatbot-for-Financial-Services">↗ View Repository</a>
+[↗ View Repository](https://github.com/Bekamgenene/rag-complaint-chatbot-for-Financial-Services)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📊 Insurance Risk Analytics
+Predictive modeling and analytics pipeline for insurance risk assessment.
 
-Predictive modeling and analytics for insurance risk assessment.
+`Python` `Machine Learning` `Data Analytics`
 
-**Focus:** Python · Machine Learning · Data Analytics
-
-<a href="https://github.com/Bekamgenene/Insurance-Risk-Analytics-Predictive-Modeling">↗ View Repository</a>
+[↗ View Repository](https://github.com/Bekamgenene/Insurance-Risk-Analytics-Predictive-Modeling)
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💻 Job Portal
+Full-stack recruitment platform built with the MERN stack.
 
-Full-stack recruitment platform built using the MERN stack.
+`React` `Node.js` `MongoDB`
 
-**Focus:** React · Node.js · MongoDB
-
-<a href="https://github.com/Bekamgenene/jobportal">↗ View Repository</a>
+[↗ View Repository](https://github.com/Bekamgenene/jobportal)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 More Projects
+### 📂 More Projects
+Experiments, applications, and ongoing development work.
 
-Explore my repositories to discover more experiments, applications, and development work.
-
-<a href="https://github.com/Bekamgenene?tab=repositories">↗ Explore All Repositories</a>
+[↗ Explore All Repositories](https://github.com/Bekamgenene?tab=repositories)
 
 </td>
 </tr>
@@ -190,40 +120,57 @@ Explore my repositories to discover more experiments, applications, and developm
 
 ---
 
-<!-- ================= TECH STACK ================= -->
-
-## `~/stack`
-
-```bash
-$ scan --loadout --top-level
-```
+## 🧰 Tech Stack
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-00D9FF?style=flat-square&logo=python&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-00D9FF?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-00D9FF?style=flat-square&logo=typescript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00D9FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00D9FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00D9FF)
 
 **AI & Machine Learning**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-00D9FF?style=flat-square&logo=tensorflow&logoColor=black)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-00D9FF?style=flat-square&logo=scikitlearn&logoColor=black)
-![XGBoost](https://img.shields.io/badge/XGBoost-00D9FF?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-00D9FF?style=flat-square&logo=pandas&logoColor=black)
-![NumPy](https://img.shields.io/badge/NumPy-00D9FF?style=flat-square&logo=numpy&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-00D9FF?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=00D9FF)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=00D9FF)
+![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge&logoColor=00D9FF)
+![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=00D9FF)
+![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=00D9FF)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logoColor=00D9FF)
 
 **Web Development**
 
-![React](https://img.shields.io/badge/React-00D9FF?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-00D9FF?style=flat-square&logo=nodedotjs&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-00D9FF?style=flat-square&logo=mongodb&logoColor=black)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00D9FF)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00D9FF)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=00D9FF)
 
 **Tools & DevOps**
 
-![Git](https://img.shields.io/badge/Git-00D9FF?style=flat-square&logo=git&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-00D9FF?style=flat-square&logo=docker&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-00D9FF?style=flat-square&logo=postman&logoColor=black)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00D9FF)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=00D9FF)
+![Postman](https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=00D9FF)
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=bekamgenene&show_icons=true&theme=transparent&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github&count_private=true"/>
+<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bekamgenene&layout=compact&theme=transparent&hide_border=true&title_color=00D9FF&text_color=C9D1D9&langs_count=8"/>
+
+<img width="80%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=bekamgenene&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=888888"/>
+
+</div>
+
+---
+
+## 📊 Contribution Activity
+
+<div align="center">
+
+<img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=bekamgenene&bg_color=0d1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+
+</div>
 
 ---
 
@@ -231,14 +178,10 @@ $ scan --loadout --top-level
 
 <div align="center">
 
-```bash
-$ exit
-```
-
 ### Building intelligent systems. Solving real problems.
 
-**Thanks for visiting my profile!**
+**Thanks for visiting my profile! ⭐ If you like my work, consider starring a repo.**
 
-<img src="https://komarev.com/ghpvc/?username=bekamgenene&style=flat-square&color=00D9FF&label=PROFILE+VISITS"/>
+<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00D4FF,50:090979,100:020024&section=footer"/>
 
 </div>
